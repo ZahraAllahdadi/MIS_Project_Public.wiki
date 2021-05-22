@@ -22,11 +22,6 @@
 Salesforce نقشه سفر مشتری را به شکل زیر تعریف می‌کند:
 نقشه سفر مشتری نمایش بصری تک تک تجربه‌هایی است که مشتریان‌تان با شما دارند. این نقشه، قصه‌ی تجربه‌ی مشتری از برند شما را،  از نخستین مواجهه تا زمانی که رابطه‌ی بلندمدت شکل می‌گیرد، بیان می‌کند.
 همچنین آدام ریچاردسون نقشه سفر مشتری را "دیاگرامی که گام‌ به گام مسیر درگیر شدن مشتریان را با یک شرکت، محصول فیزیکی، تجربه‌ی آنلاین، تجربه‌ی خرده‌فروشی، خدمت و یا ترکیبی از این‌ها نمایش می‌دهد. هر چقدر نقاط تماس [تعداد مراحل] بیشتر باشد، چنین نقشه‌ای پیچیده‌تر، و البته ضروری‌تر خواهد بود." تعریف می‌کند.
-<br>
-<img src="https://s18.picofile.com/file/8434347626/CJM1.png" alt="CJM" width="800" height="312">
-<img src="https://s18.picofile.com/file/8434347642/CJM2.png" alt="CJM" width="800" height="312">
-<img src="https://s18.picofile.com/file/8434347668/CJM3.png" alt="CJM" width="800" height="312">
-<br>
 
 <div dir = "rtl" style="direction:rtl;line-height:300%;">
 	<font face="XB Zar" size=3>
@@ -188,5 +183,15 @@ Salesforce نقشه سفر مشتری را به شکل زیر تعریف می‌
         </ul>
     </font>
 </div>
-
-![actions](D:\sem8\MIS\CJM1.png)
+<div dir = "rtl" style="direction:rtl;line-height:300%;">
+	<font face="XB Zar" size=3>
+        <br/>
+		<font color=#FF7500 size=6>
+              نقشه سفر مشتری
+        </font>
+        <ul>
+<br>
+<img src="https://s18.picofile.com/file/8434347626/CJM1.png" alt="CJM" width="800" height="312">
+<img src="https://s18.picofile.com/file/8434347642/CJM2.png" alt="CJM" width="800" height="312">
+<img src="https://s18.picofile.com/file/8434347668/CJM3.png" alt="CJM" width="800" height="312">
+<br>
