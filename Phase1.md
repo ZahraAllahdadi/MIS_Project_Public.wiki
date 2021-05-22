@@ -28,11 +28,6 @@ Salesforce نقشه سفر مشتری را به شکل زیر تعریف می‌
 <img src="https://s18.picofile.com/file/8434347668/CJM3.png" alt="CJM" width="800" height="312">
 <br>
 
-
-        </ul>
-    </font>
-</div>
-
 <div dir = "rtl" style="direction:rtl;line-height:300%;">
 	<font face="XB Zar" size=3>
         <br/>
