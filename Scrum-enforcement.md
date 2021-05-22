@@ -36,8 +36,6 @@
 		<div align=center>
       <br/>
       <br/>
-      <br/>
-<img src="https://s19.picofile.com/file/8434370842/Screenshot_290_.png" width="404" height="646">  <img src="https://s19.picofile.com/file/8434370834/Screenshot_289_.png" width="404" height="646">  
-
-
+<img src="https://s19.picofile.com/file/8434370842/Screenshot_290_.png" width="404" height="646">  <img src="https://s19.picofile.com/file/8434370834/Screenshot_289_.png" width="404" height="646">  <img src="https://s19.picofile.com/file/8434371468/Untitled.png" width="470" height="282">
 </div>
+
