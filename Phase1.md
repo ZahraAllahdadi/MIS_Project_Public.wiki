@@ -69,6 +69,9 @@ Salesforce نقشه سفر مشتری را بدین شکل تعریف می‌ک�
 </div>
 
 
+<div dir = "rtl" style="direction:rtl;line-height:300%;">	
+		<div align=center>
+<img src="https://s18.picofile.com/file/8434375634/persona.png" alt="CJM" width="800" height="557">
 
 <div dir = "rtl" style="direction:rtl;line-height:300%;">
 	<font face="XB Zar" size=3>
@@ -230,8 +233,6 @@ Salesforce نقشه سفر مشتری را بدین شکل تعریف می‌ک�
 [3] 	[Online]. Available: https://www.slideshare.net/mazenmohammedbdwi/resturant-stakeholders.
 <br/>
 [4] 	[Online]. Available: https://courses.lumenlearning.com/boundless-accounting/chapter/overview-of-key-elements-of-the-business/#:~:text=Key%20Takeaways&text=Internal%20stakeholders%20are%20entities%20within,regulators%2C%20investors%2C%20suppliers)..
-
-
         </ul>
     </font>
 </div>
