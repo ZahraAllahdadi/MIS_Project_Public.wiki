@@ -62,9 +62,14 @@ Salesforce نقشه سفر مشتری را بدین شکل تعریف می‌ک�
 <br/>
 *	با تکنولوژی ارتباط خوبی دارد و تقریبا در تمام جنبه‌های زندگی فردی‌اش این ارتباط دیده می‌شود.
 <br/>
-توضیحات مربوط به پرسونا به طور مفصل در فایل پرسونا که کامیت شده است موجود می‌باشد.
-        </ul>
-    </font>
+<br/>
+<div dir = "rtl" style="direction:rtl;line-height:300%;">	
+		<div align=center>
+<img src="https://s18.picofile.com/file/8434373176/persona.jpg" alt="persona" width="800" height="500">
+</div>
+
+</ul>
+</font>
 </div>
 
 
