@@ -39,7 +39,28 @@
       <br/>
 <img src="https://s19.picofile.com/file/8434370842/Screenshot_290_.png" width="404" height="646">  <img src="https://s19.picofile.com/file/8434370834/Screenshot_289_.png" width="404" height="646">  <img src="https://s19.picofile.com/file/8434371468/Untitled.png" width="470" height="282">
 </div>
-فاز دو
+
+
+
+<div dir = "rtl" style="direction:rtl;line-height:300%;">
+	<font face="XB Zar" size=3>
+        <br/>
+		<font color=#FF7500 size=6>
+              فاز دو
+<br/>
+        </font>
+        <ul>
+           
 مجددا در ابتدای هفته¬ی اول جلسه¬ی اسکرام به صورت مجازی برای اسپرینت دوم برگزار شد.
 در این جلسه فاز دوم را تشریح کردیم و وظایفی که قرار است در این فاز انجام شود را به صورت تسک¬های ریزدانه¬ی قابل اجرا توسط یک نفر تبدیل شد. این وظایف را بین افراد گروه تقسیم کردیم و تلاش کردیم این تقسیم بندی به گونه¬ای موازی باشد. تسک¬ها را در محیط گیت¬هاب در برد to do چیدیم و افراد در طی این 2 هفته تسک¬های خودشان را برداشتند و پس از انجام در برد done قرار دادند. تسک هایمان شامل کشیدن هریک از 3 نمودار و ویرایش آنها بود و همچنین آماده کردن گزارش و کشیدن نمودار burn down و مرتب سازی ویکی.
+        </ul>
+    </font>
+</div>
+
+<div dir = "rtl" style="direction:rtl;line-height:300%;">	
+		<div align=center>
+      <br/>
+      <br/>
+<img src="https://s19.picofile.com/file/8435643634/to_do_list.png" width="404" height="646">  <img src="https://s19.picofile.com/file/8434370834/Screenshot_289_.png" width="404" height="646">  <img src="https://s18.picofile.com/file/8435643576/burn_down_chartpng.png" width="470" height="282">
+</div>
 
