@@ -57,10 +57,18 @@
     </font>
 </div>
 
+<div dir = "rtl" style="direction:rtl;line-height:300%;">
+	<font face="XB Zar" size=3>
+        <br/>
+           در ادامه تصاویر task board و نمودار burn down را می‌بینیم.
+        </ul>
+    </font>
+</div>
+
 <div dir = "rtl" style="direction:rtl;line-height:300%;">	
 		<div align=center>
       <br/>
       <br/>
-<img src="https://s19.picofile.com/file/8435643634/to_do_list.png" width="404" height="646">  <img src="https://s19.picofile.com/file/8434370834/Screenshot_289_.png" width="404" height="646">  <img src="https://s18.picofile.com/file/8435643576/burn_down_chartpng.png" width="470" height="282">
+<img src="https://s19.picofile.com/file/8435658484/done_list.png" width="404" height="646"><img src="https://s19.picofile.com/file/8435643634/to_do_list.png" width="404" height="646">    <img src="https://s18.picofile.com/file/8435643576/burn_down_chartpng.png" width="470" height="282">
 </div>
 
