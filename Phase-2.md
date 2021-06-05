@@ -15,6 +15,6 @@
 ابتدا غذا از سرآشپز به گارسون و سپس از گارسون به مشتری تحویل داده می‌شود
 
 <br>
-<img src="https://s18.picofile.com/file/8435643168/table1.JPG" alt="CJM" width="800" height="557">
-<img src="https://s19.picofile.com/file/8435643176/table2.JPG" alt="CJM" width="800" height="557">
-<img src="https://s18.picofile.com/file/8435643184/table3.JPG" alt="CJM" width="800" height="557">
+<img src="https://s18.picofile.com/file/8435643168/table1.JPG" alt="CJM" width="789" height="838">
+<img src="https://s19.picofile.com/file/8435643176/table2.JPG" alt="CJM" width="789" height="838">
+<img src="https://s18.picofile.com/file/8435643184/table3.JPG" alt="CJM" width="789" height="838">
