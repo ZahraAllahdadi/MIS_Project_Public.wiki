@@ -5,10 +5,9 @@
 	<font face="XB Zar" size=3>
         <br/>
 		<font color=#FF7500 size=6>
-              فرضیات نمودار activity
+              فرضیات ورود و ثبت نام به صورت 1
         </font>
         <ul>
-فرآیند ثبت نام و ورود
       <br/>
      </ul>
     </font>
