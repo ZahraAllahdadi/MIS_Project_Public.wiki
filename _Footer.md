@@ -5,23 +5,7 @@
 	<font face="XB Zar" size=3>
         <br/>
 		<font color=#FF7500 size=6>
-              فرضیات ورود و ثبت نام به صورت 1
-        </font>
-        <ul>
-      <br/>
-     </ul>
-    </font>
-</div>
-
-
-<div dir = "rtl" style="direction:rtl;line-height:300%;">  
-    <div align=center>
-<img src="https://s18.picofile.com/file/8436736384/%D9%86%D8%B8%D8%B1%D8%B3%D9%86%D8%AC%DB%8C.png" alt="CJM" width="650" height="730">
-<div dir = "rtl" style="direction:rtl;line-height:300%;">
-	<font face="XB Zar" size=3>
-        <br/>
-		<font color=#FF7500 size=6>
-              فرضیات ورود و ثبت نام به صورت 2
+              فرآیند ورود و ثبت نام به صورت 1
         </font>
         <ul>
       <br/>
@@ -36,7 +20,22 @@
 	<font face="XB Zar" size=3>
         <br/>
 		<font color=#FF7500 size=6>
-              فرضیات ورود و ثبت نام به صورت 2
+              فرآیند ورود و ثبت نام به صورت 2
+        </font>
+        <ul>
+      <br/>
+     </ul>
+    </font>
+</div>
+
+<div dir = "rtl" style="direction:rtl;line-height:300%;">  
+    <div align=center>
+<img src="https://s18.picofile.com/file/8436736384/%D9%86%D8%B8%D8%B1%D8%B3%D9%86%D8%AC%DB%8C.png" alt="CJM" width="650" height="730">
+<div dir = "rtl" style="direction:rtl;line-height:300%;">
+	<font face="XB Zar" size=3>
+        <br/>
+		<font color=#FF7500 size=6>
+             فرآیند نظرسنجی
         </font>
         <ul>
       <br/>
