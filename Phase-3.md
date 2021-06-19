@@ -93,3 +93,20 @@
      </ul>
     </font>
 </div>
+
+
+
+<div dir = "rtl" style="direction:rtl;line-height:300%;">  
+    <div align=center>
+<<a href="https://uupload.ir/" target="_blank"><img src="https://s4.uupload.ir/files/er_2vy.png" border="0" alt="دیاگرام ای آر" /></a>
+<div dir = "rtl" style="direction:rtl;line-height:300%;">
+	<font face="XB Zar" size=3>
+        <br/>
+		<font color=#FF7500 size=6>
+             دیاگرام موجودیت-رابطه
+        </font>
+        <ul>
+      <br/>
+     </ul>
+    </font>
+</div>
