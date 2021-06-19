@@ -60,14 +60,16 @@
     </font>
 </div>
 
+
+
 <div dir = "rtl" style="direction:rtl;line-height:300%;">  
     <div align=center>
-<img src="https://s18.picofile.com/file/8436736384/%D9%86%D8%B8%D8%B1%D8%B3%D9%86%D8%AC%DB%8C.png" alt="CJM" width="732" height="609">
+<img src="https://s19.picofile.com/file/8436941800/reservation.png" alt="CJM" width="832" height="709">
 <div dir = "rtl" style="direction:rtl;line-height:300%;">
 	<font face="XB Zar" size=3>
         <br/>
 		<font color=#FF7500 size=6>
-             فرآیند نظرسنجی
+             فرآیند سفارش غذا
         </font>
         <ul>
       <br/>
@@ -75,3 +77,19 @@
     </font>
 </div>
 
+
+
+<div dir = "rtl" style="direction:rtl;line-height:300%;">  
+    <div align=center>
+<img src="https://s19.picofile.com/file/8436941918/%D8%AA%D8%AD%D9%88%DB%8C%D9%84_%D9%88_%D8%AA%D9%87%DB%8C%D9%87_%D8%BA%D8%B0%D8%A7.png" alt="CJM" width="732" height="609">
+<div dir = "rtl" style="direction:rtl;line-height:300%;">
+	<font face="XB Zar" size=3>
+        <br/>
+		<font color=#FF7500 size=6>
+             فرآیند تهیه و تحویل غذا
+        </font>
+        <ul>
+      <br/>
+     </ul>
+    </font>
+</div>
