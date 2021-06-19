@@ -33,6 +33,10 @@
 فرآیند ورود و ثبت نام به صورت 1
 
 
+
+
+
+
 در این حالت چون مشتری را یک عامل بیرونی فرض کرده بودیم، آن را به صورت یک پول جداگانه در نظر گرفتیم و چون فقط مسیج از آن وارد و خارج می‌شود، بلک باکس است. با این حال یکبار دیگر هم نمودار را کشیدیم و این بار مشتری را یک نقش گرفتیم.
         </font>
         <ul>
@@ -43,7 +47,7 @@
 
 <div dir = "rtl" style="direction:rtl;line-height:300%;">  
     <div align=center>
-<img src="https://s18.picofile.com/file/8436736992/%D9%88%D8%B1%D9%88%D8%AF_%D9%88_%D8%AB%D8%A8%D8%AA_%D9%86%D8%A7%D9%85_%D9%85%D8%B4%D8%AA%D8%B1%DB%8C_2.png" alt="CJM" width="650" height="730">
+<img src="https://s18.picofile.com/file/8436736992/%D9%88%D8%B1%D9%88%D8%AF_%D9%88_%D8%AB%D8%A8%D8%AA_%D9%86%D8%A7%D9%85_%D9%85%D8%B4%D8%AA%D8%B1%DB%8C_2.png" alt="CJM" width="1259" height="1092">
 <div dir = "rtl" style="direction:rtl;line-height:300%;">
 	<font face="XB Zar" size=3>
         <br/>
@@ -58,7 +62,7 @@
 
 <div dir = "rtl" style="direction:rtl;line-height:300%;">  
     <div align=center>
-<img src="https://s18.picofile.com/file/8436736384/%D9%86%D8%B8%D8%B1%D8%B3%D9%86%D8%AC%DB%8C.png" alt="CJM" width="650" height="730">
+<img src="https://s18.picofile.com/file/8436736384/%D9%86%D8%B8%D8%B1%D8%B3%D9%86%D8%AC%DB%8C.png" alt="CJM" width="732" height="609">
 <div dir = "rtl" style="direction:rtl;line-height:300%;">
 	<font face="XB Zar" size=3>
         <br/>
